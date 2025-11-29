@@ -4,7 +4,23 @@ This library provides a `SupabaseSteamAuth` adapter specifically designed for Su
 
 ## Installation
 
-Since this is a local library, you can copy the `src` folder to your Supabase functions shared directory or publish it to a private registry.
+### For Deno (Supabase Edge Functions)
+
+```typescript
+import { SupabaseSteamAuth } from "npm:@skhashaev/steam-login";
+```
+
+### For Node.js
+
+```bash
+npm install @skhashaev/steam-login
+```
+
+Then import:
+
+```typescript
+import { SupabaseSteamAuth } from "@skhashaev/steam-login";
+```
 
 ## Usage
 
@@ -14,7 +30,7 @@ The `handleRequest` method automatically detects if the request is a login attem
 
 ```typescript
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
-import { SupabaseSteamAuth } from "../shared/steam-login/adapters/supabase.ts";
+import { SupabaseSteamAuth } from "npm:@skhashaev/steam-login";
 
 const REALM = "https://your-project.functions.supabase.co";
 const RETURN_URL = `${REALM}/steam-auth`;

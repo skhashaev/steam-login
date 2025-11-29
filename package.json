@@ -1,15 +1,28 @@
 {
-  "name": "steam-login",
+  "name": "@skhashaev/steam-login",
   "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "demo": "ts-node demo/server.ts"
-  },
-  "keywords": [],
-  "author": "",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
   "license": "ISC",
-  "description": "",
+  "scripts": {
+    "build": "tsc",
+    "demo": "ts-node demo/server.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "steam",
+    "openid",
+    "login",
+    "auth",
+    "supabase"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "author": "Shamil Khashaev",
+  "description": "A lightweight library for Steam OpenID authentication, with adapter for Supabase Edge Functions.",
   "devDependencies": {
     "@types/node": "^24.10.1",
     "ts-node": "^10.9.2",

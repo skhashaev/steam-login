@@ -1,4 +1,4 @@
-import { SteamAuth, SteamAuthOptions } from '../core/steam-auth';
+import { SteamAuth, SteamAuthOptions } from '../../core/steam-auth';
 
 export type SteamAuthResult =
   | { type: 'redirect'; response: Response }
